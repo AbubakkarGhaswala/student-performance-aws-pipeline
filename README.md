@@ -28,7 +28,7 @@ Raw CSV → S3 (Raw Bucket)
 
 ## Project Overview
 
-This project builds a fully automated cloud ETL pipeline on AWS that:
+This project builds a cloud-based ETL pipeline on AWS that:
 
 - Stores raw student performance data in S3
 - Uses Glue Crawler to automatically detect schema
